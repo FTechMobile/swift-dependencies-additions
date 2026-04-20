@@ -1,5 +1,5 @@
 import Dependencies
-@_spi(Internals) import DependenciesAdditionsBasics
+import DependenciesAdditionsBasics
 import XCTestDynamicOverlay
 
 #if os(watchOS)
@@ -50,7 +50,7 @@ import XCTestDynamicOverlay
       @FunctionProxy public var enableWaterLock: @Sendable () -> Void
     }
 
-    @_spi(Internals) public var _implementation: Implementation
+    public var _implementation: Implementation
 
     /// The name assigned to the underlying device.
     public var name: String {
